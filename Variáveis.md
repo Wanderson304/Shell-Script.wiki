@@ -13,7 +13,7 @@
 -- set | grep [Nome_da_variavel]
 
 - Exportar uma variável para o sistema<br>
-- Obs: A variavel será apagada após a sessão atual for encerrada.
+- Obs: A variavel será apagada após a sessão atual for encerrada.<br>
 -- export [Nome_da_variavel]
 
 - Encontar uma variavel dentro das variaveis de ambiente do sistema em **evn**<br>

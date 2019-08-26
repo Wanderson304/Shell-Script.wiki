@@ -24,4 +24,8 @@
 
 **Arrays**
 
+- Declarar um Array com 4 elementos<br>
+-- frutas=("Maça","Manga","Jaca","Goiaba")
 
+- Exibir o primeiro elemento de um Array<br>
+-- echo ${frutas[0]}

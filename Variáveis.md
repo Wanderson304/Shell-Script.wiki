@@ -41,3 +41,14 @@
 
 - Exibir os elementos de um Array a partir da terceira posição<br>
 -- echo ${frutas[0]:2}
+
+- Exibir elementos de do Array a partir do 2º elemento até o 4º<br>
+  :1:3 é espaço de elementos desejados<br>
+-- echo ${frutas[@]:1:3}
+
+- Deletar o o terceiro elemento de um Array<br>
+-- unset frutas[2]
+
+- Deletar todos os elementos do Array<br>
+-- unset frutas
+

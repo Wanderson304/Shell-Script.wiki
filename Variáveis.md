@@ -33,4 +33,5 @@
 - Exibir quantos elementos tem um determinado Array<br>
 -- echo ${#frutas[@]}
 
-
+- Exibir todos os elementos de um Array<br>
+-- echo ${frutas[*]}

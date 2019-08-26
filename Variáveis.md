@@ -29,3 +29,8 @@
 
 - Exibir o primeiro elemento de um Array<br>
 -- echo ${frutas[0]}
+
+- Exibir quantos elementos tem um determinado Array<br>
+-- echo ${#frutas[@]}
+
+

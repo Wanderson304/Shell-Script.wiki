@@ -35,3 +35,9 @@
 
 - Exibir todos os elementos de um Array<br>
 -- echo ${frutas[*]}
+
+- Exibir os elementos de um Array a partir da segunda posição<br>
+-- echo ${frutas[0]:1}
+
+- Exibir os elementos de um Array a partir da terceira posição<br>
+-- echo ${frutas[0]:2}

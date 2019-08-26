@@ -22,4 +22,6 @@
 - Encontar uma variavel dentro das variaveis de ambiente do sistema em **printenv**<br>
 -- printenv | grep [Nome_da_variavel_procurada]<br>
 
+**Arrays**
+
 

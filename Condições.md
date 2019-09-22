@@ -14,6 +14,10 @@ Testando se um arquivo é normal<br>
 Testando se um arquivo é um diretório<br>
 -- test -d [nome_do_arquivo]; echo $?
 
+Estruturas condicionais <br>
+
+Mais sobre estruturas condicionais [Aqui](https://aurelio.net/shell/canivete/#ifwhilefor)<br>
+
 
 
 

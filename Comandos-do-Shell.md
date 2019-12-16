@@ -1,3 +1,3 @@
 **Comandos do Shell**
 
-[Tipos de comandos](https://www.vivaolinux.com.br/topico/Comandos/Tipos-de-comandos) <br>
+[Tipos de comandos](https://vike.io/pt/483861/) <br>

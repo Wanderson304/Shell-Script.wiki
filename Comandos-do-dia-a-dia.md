@@ -1,5 +1,10 @@
 **Comandos do dia a dia**
 
+
+**Comandos de busca**
+
+[Comandos de Busca](https://www.udemy.com/course/terminal-linux-do-zero-ao-gerenciamento-de-redes/learn/lecture/8439626?start=0#overview) <br>
+
 **Executar arquivos**
 
 - Dá permissão para executar um arquivo<br>

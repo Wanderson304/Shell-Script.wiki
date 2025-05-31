@@ -1,5 +1,11 @@
 **Variáveis**
 
+- Declarar uma variável <br>
+  nome_variavel=valor_variavel
+
+- Chamar uma variável <br>
+  $nome_variavel
+
 - Exibir todas as variáveis do sistema.<br>
   printenv
 

@@ -1,5 +1,7 @@
 **Variáveis**
 
+[Como ler e definir variáveis de ambiente e de shell no Linux](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-linux-pt) <br>
+
 - Declarar uma variável <br>
   nome_variavel=valor_variavel
 
